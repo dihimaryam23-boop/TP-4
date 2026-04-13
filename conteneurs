@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charse="UTE-8">
+        <title TP4-CSS ></title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container1">
+    <div class="box1">
+        <img src="imag-1.jfif" alt="Imag1">
+        <h1>Intélegence Artificielle</h1>
+        <p>Introdction aux concets du Machine Learning</p>
+        <button>Voir plus</button>
+        </div>
+        <div class="box2">
+        <img src="imagweb.webp"alt="Imag2">
+        <h1>Developpement Web</h1>
+        <p>Crétion d'application web modernes</p>
+        <button>Voir plus</button>
+        </div>
+        <div class="box3">
+        <img src="Imag3.webp" alt="Imag3">
+        <h1>Cybersécurité</h1>
+        <p>Protection des systémes et des données contre les attaques</p>
+        <button>Voir plus</button>
+        </div>
+    </div> <br> <br>
+        <div class="container2">
+            <div class="box4">
+                <img src="imag4.jfif" alt="Imag4">
+                <h1>Robotique</h1>
+                <p>Conception et programmation des robots intelligents</p>
+                <button>voir plus</button>
+            </div>
+            <div class="box5">
+                <img src="imag-4.jfif" alt="Imag5">
+                <h1>Cloud Computing</h1>
+                <p>Stockage et gestion des données sur internet</p>
+                <button>voir plus</button>
+            </div>
+            <div class="box6">
+                <img src="imag5.jpg" alt="Imag6">
+                <h1>Intelligence des Données</h1>
+                <p>Traitement de grandes quantités de données rapidement</p>
+                <button>Voir plus</button>
+            </div>
+        </div>
+        </body>
+</html>
